@@ -5,7 +5,10 @@
 @media (max-width: 550px) {
   .heading h1 { font-size: clamp(24px, 7vw, 30px); }
   .heading p { font-size: 16px; }
-  .heading .reset { flex: 0 0 44px; min-height: 44px; justify-content: center; }
+  .heading { gap: 10px; }
+  .heading > :first-child { min-width: 0; }
+  .heading > :last-child { flex-shrink: 0; }
+  .heading .reset { width: 44px; min-height: 44px; justify-content: center; }
   .device-body { padding: 20px 12px; }
   .phone { max-width: 100%; }
   .legend-list { flex-wrap: wrap; }
